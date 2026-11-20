@@ -33,7 +33,7 @@ export default function App() {
         <Projects />
         <Skills />
         <Education />
-        <Contact onEmail={() => copyEmail('Opening your mail app · address copied')} />
+        <Contact onCopy={() => copyEmail('Email address copied')} notify={notify} />
       </div>
       <div className={`toast${toast.show ? ' show' : ''}`} role="status">{toast.text}</div>
     </>

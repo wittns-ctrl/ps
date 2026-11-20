@@ -10,6 +10,8 @@ const paths = {
   cap: <path d="M2 9l10-5 10 5-10 5L2 9zM6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6" />,
   sparkle: <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3zM19 15.5l.6 1.9 1.9.6-1.9.6-.6 1.9-.6-1.9-1.9-.6 1.9-.6.6-1.9z" />,
   arrow: <path d="M7 17L17 7M8 7h9v9" />,
+  chevron: <path d="M6 9l6 6 6-6" />,
+  copy: (<><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 012-2h8" /></>),
 }
 
 export default function Icon({ name, className }) {
