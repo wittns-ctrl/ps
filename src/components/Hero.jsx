@@ -19,7 +19,7 @@ export default function Hero({ onCopy }) {
       </div>
       <div className="hero">
         <div className="avatar">
-          <img src={profile.photo} alt={`Portrait of ${profile.name}`} width="96" height="96" />
+          <img src={profile.photo} alt={`Portrait of ${profile.name}`} width="96" height="96" fetchPriority="high" />
           <span className="tag"><i></i>{profile.name}</span>
         </div>
         <div className="role">{profile.role}</div>

@@ -54,7 +54,7 @@ export function Projects() {
           <article className="proj" key={p.name}>
             <a className={`thumb${p.image ? ' has-img' : ''}`} href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${p.name} (live site)`}>
               {p.image
-                ? <img src={p.image} alt={`${p.name} homepage`} loading="lazy" decoding="async" width="1900" height="972" />
+                ? <img src={p.image} alt={`${p.name} homepage`} loading="lazy" decoding="async" width="1000" height="513" />
                 : new URL(p.url).hostname.replace(/^www\./, '')}
             </a>
             <h3>{p.name} <a href={p.url} target="_blank" rel="noopener noreferrer">Live <Icon name="arrow" /></a></h3>
