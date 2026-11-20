@@ -17,7 +17,6 @@ const emailOptions = [
     href: `https://outlook.live.com/mail/0/deeplink/compose?to=${enc(profile.email)}&subject=${enc(subject)}&body=${enc(contactMessage)}`,
   },
 ]
-const mailto = `mailto:${profile.email}?subject=${enc(subject)}&body=${enc(contactMessage)}`
 
 export default function Contact({ onCopy, notify }) {
   const whatsapp = socials.find(s => s.label === 'WhatsApp')
@@ -38,23 +37,6 @@ export default function Contact({ onCopy, notify }) {
   function openWebMail(label) {
     setOpen(false)
     notify(`Opening ${label} in a new tab…`)
-  }
-
-  // A page can't tell directly whether a mail app exists. If one opens, the page loses
-  // focus; if focus never leaves, no app handled the link, so say that honestly.
-  function openMailApp(e) {
-    e.preventDefault()
-    setOpen(false)
-    let handled = false
-    const onBlur = () => { handled = true }
-    window.addEventListener('blur', onBlur, { once: true })
-    window.location.href = mailto
-    setTimeout(() => {
-      window.removeEventListener('blur', onBlur)
-      if (!handled && document.hasFocus()) {
-        notify('No mail app is set up on this device. Use Gmail or Outlook, or copy the address.', 5000)
-      }
-    }, 1200)
   }
 
   function copy() {
@@ -79,7 +61,6 @@ export default function Contact({ onCopy, notify }) {
                   <Icon name="arrow" />{o.label}
                 </a>
               ))}
-              <a role="menuitem" href={mailto} onClick={openMailApp}><Icon name="mail" />Mail app</a>
               <button type="button" role="menuitem" onClick={copy}><Icon name="copy" />Copy address</button>
             </div>
           )}
