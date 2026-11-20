@@ -1,8 +1,8 @@
 import { useRef, useState } from 'react'
 import Reveal from './Reveal.jsx'
 import Icon from './Icon.jsx'
-import { pricing } from '../data.js'
-import { whatsappLink, gmailLink, mailtoLink } from '../contactLinks.js'
+import { pricing, profile } from '../data.js'
+import { whatsappLink, gmailLink, outlookLink } from '../contactLinks.js'
 
 const usd = n => `$${Number(n).toLocaleString('en-US')}`
 
@@ -12,11 +12,15 @@ export default function Pricing() {
   const [mode, setMode] = useState('negotiate') // 'negotiate' asks for a price; 'start' does not
   const [form, setForm] = useState({ name: '', offer: '', details: '' })
   const [errors, setErrors] = useState({})
+  const [copied, setCopied] = useState(false)
+  const [manual, setManual] = useState('')
 
   function open(p, m) {
     setPlan(p)
     setMode(m)
     setErrors({})
+    setCopied(false)
+    setManual('')
     setForm(f => ({ ...f, offer: '' }))
     dialogRef.current.showModal()
   }
@@ -26,6 +30,8 @@ export default function Pricing() {
   const update = key => e => {
     setForm(f => ({ ...f, [key]: e.target.value }))
     setErrors(er => ({ ...er, [key]: undefined }))
+    setCopied(false)
+    setManual('')
   }
 
   function validate() {
@@ -54,6 +60,21 @@ export default function Pricing() {
   const subject = () => mode === 'negotiate'
     ? `Price proposal: ${plan.name} package (${usd(form.offer)})`
     : `Enquiry: ${plan.name} package`
+
+  // Copies the whole email (address, subject and message) so it can be pasted into any
+  // mail app. If the browser blocks clipboard access, show the text to copy by hand.
+  async function copyMessage() {
+    if (!validate()) return
+    const text = `To: ${profile.email}\nSubject: ${subject()}\n\n${message()}`
+    setManual('')
+    try {
+      await navigator.clipboard.writeText(text)
+      setCopied(true)
+    } catch {
+      setCopied(false)
+      setManual(text)
+    }
+  }
 
   // Each send button is a real link; validation blocks it until the form is complete.
   function send(e, build) {
@@ -112,7 +133,22 @@ export default function Pricing() {
               <a className="btn" href="#" target="_blank" rel="noopener noreferrer" onClick={e => send(e, () => whatsappLink(message()))}><Icon name="chat" />Send on WhatsApp</a>
               <a className="btn ghost" href="#" target="_blank" rel="noopener noreferrer" onClick={e => send(e, () => gmailLink(subject(), message()))}><Icon name="mail" />Send by Gmail</a>
             </div>
-            <a className="alt-mail" href="#" onClick={e => send(e, () => mailtoLink(subject(), message()))}>Or use your own email app</a>
+            <div className="alt-mail">
+              <span>Prefer another app?</span>
+              <a href="#" target="_blank" rel="noopener noreferrer" onClick={e => send(e, () => outlookLink(subject(), message()))}>Send with Outlook</a>
+              <span aria-hidden="true">·</span>
+              <button type="button" onClick={copyMessage}>Copy message</button>
+            </div>
+            {copied && (
+              <p className="copied" role="status">
+                <Icon name="check" /><span>Copied. Paste it into any email app and send it to <b>{profile.email}</b>.</span>
+              </p>
+            )}
+            {manual && (
+              <label>Copy this message and send it to {profile.email}
+                <textarea rows="6" readOnly value={manual} onFocus={e => e.target.select()} />
+              </label>
+            )}
           </form>
         )}
       </dialog>

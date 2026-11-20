@@ -106,8 +106,12 @@ h2 span{color:var(--muted)}
 .err{color:#c2410c;font-size:12px;font-weight:600}
 .nego-send{display:flex;gap:8px;flex-wrap:wrap}
 .nego-send .btn{flex:1 1 180px;justify-content:center}
-.alt-mail{text-align:center;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
-.alt-mail:hover{color:var(--ink)}
+.alt-mail{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:4px 8px;font-size:13px;color:var(--muted)}
+.alt-mail a,.alt-mail button{font:inherit;font-weight:700;color:var(--ink);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.alt-mail a:hover,.alt-mail button:hover{text-decoration-thickness:2px}
+.copied{display:flex;align-items:flex-start;gap:8px;background:var(--chip);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.5;color:var(--ink)}
+.copied svg{width:16px;height:16px;flex:none;margin-top:2px;stroke:#15803d;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.copied b{overflow-wrap:anywhere}
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 24px}
 .skills h4{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
