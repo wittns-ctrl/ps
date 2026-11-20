@@ -17,7 +17,6 @@ export const contactMessage = "Hi Witness, I found your portfolio and I'd like t
 export const socials = [
   { label: 'GitHub', href: 'https://github.com/wittns-ctrl' },
   { label: 'X', href: 'https://x.com/MWitness5379' },
-  // TODO: confirm the number may be public before publishing.
   { label: 'WhatsApp', href: 'https://wa.me/250736752015' },
 ]
 
@@ -79,7 +78,10 @@ export const skills = [
   { group: 'Exploring', items: ['AI & ML', 'NumPy · Pandas', 'AI Engineering', 'Cloud', 'DevOps'] },
 ]
 
-// TODO: add program name and start year.
 export const education = [
-  { when: 'Present', title: 'Rwanda Coding Academy', text: 'Student in software programming, focused on full stack development and API design.' },
+  {
+    when: '2025 – Present',
+    title: 'Rwanda Coding Academy',
+    text: 'Software Programming and Embedded Systems. Focused on full stack development and API design.',
+  },
 ]
