@@ -52,9 +52,11 @@ export function Projects() {
       <div className="projects">
         {projects.map(p => (
           <article className="proj" key={p.name}>
-            <div className="thumb">
-              {p.image ? <img src={p.image} alt={`${p.name} screenshot`} /> : new URL(p.url).hostname.replace(/^www\./, '')}
-            </div>
+            <a className={`thumb${p.image ? ' has-img' : ''}`} href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${p.name} (live site)`}>
+              {p.image
+                ? <img src={p.image} alt={`${p.name} homepage`} loading="lazy" decoding="async" width="1900" height="972" />
+                : new URL(p.url).hostname.replace(/^www\./, '')}
+            </a>
             <h3>{p.name} <a href={p.url} target="_blank" rel="noopener noreferrer">Live <Icon name="arrow" /></a></h3>
             <p>{p.text}</p>
             <div className="stack">{p.tech.map(t => <span key={t}>{t}</span>)}</div>

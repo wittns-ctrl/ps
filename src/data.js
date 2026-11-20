@@ -49,14 +49,14 @@ export const projects = [
   {
     name: 'SupaMeal',
     url: 'https://supameal.vercel.app/',
-    image: null,
+    image: '/supameal.png',
     text: 'Restaurant ordering and management platform with a React front end and a NestJS/TypeScript backend.',
     tech: ['React', 'NestJS', 'TypeScript'],
   },
   {
     name: 'UmucoCore',
     url: 'https://www.umucocore.rw/',
-    image: null,
+    image: '/umucocore.png',
     text: 'A digital archive preserving and sharing Rwandan culture.',
     tech: ['Node.js', 'API'],
   },
