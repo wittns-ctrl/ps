@@ -193,6 +193,27 @@ button.pill{cursor:pointer;font-family:inherit}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+/* motion polish */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-6deg) translateY(-6px)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.top{animation:fade .6s ease both}
+.hero>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero>*:nth-child(1){animation-delay:.1s}
+.hero>*:nth-child(2){animation-delay:.2s}
+.hero>*:nth-child(3){animation-delay:.3s}
+.hero>*:nth-child(4){animation-delay:.4s}
+.hero>*:nth-child(5){animation-delay:.5s}
+.tag{animation:float 4s ease-in-out infinite 1s}
+.tag i{animation:ping 2s infinite}
+.strip span{animation:rise .6s ease both .4s}
+.svc{transition:transform .3s ease}
+.svc svg{transition:transform .3s ease}
+.svc:hover{transform:translateY(-4px)}
+.svc:hover svg{transform:scale(1.12)}
+.btn:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){.top,.hero>*,.tag,.tag i,.strip span{animation:none!important}.svc,.svc svg{transition:none!important}}
 .proj .thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;border-radius:16px;transition:transform .5s ease}
 .proj .thumb.has-img{height:auto;aspect-ratio:1900/972;overflow:hidden;border:1px solid var(--line);background:var(--line)}
 .proj:hover .thumb img{transform:scale(1.03)}
