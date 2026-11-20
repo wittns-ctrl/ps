@@ -130,7 +130,7 @@ export default function Pricing() {
             </label>
 
             <div className="nego-send">
-              <a className="btn" href="#" target="_blank" rel="noopener noreferrer" onClick={e => send(e, () => whatsappLink(message()))}><Icon name="chat" />Send on WhatsApp</a>
+              <a className="btn wa" href="#" target="_blank" rel="noopener noreferrer" onClick={e => send(e, () => whatsappLink(message()))}><Icon name="chat" />Send on WhatsApp</a>
               <a className="btn ghost" href="#" target="_blank" rel="noopener noreferrer" onClick={e => send(e, () => gmailLink(subject(), message()))}><Icon name="mail" />Send by Gmail</a>
             </div>
             <div className="alt-mail">

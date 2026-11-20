@@ -84,7 +84,7 @@ export default function Contact({ onCopy, notify }) {
             </div>
           )}
         </div>
-        {waLink && <a className="btn ghost" href={waLink} target="_blank" rel="noopener noreferrer"><Icon name="chat" />WhatsApp</a>}
+        {waLink && <a className="btn ghost wa" href={waLink} target="_blank" rel="noopener noreferrer"><Icon name="chat" />WhatsApp</a>}
       </div>
       <div className="foot">
         <span>© {new Date().getFullYear()} {profile.fullName}. All rights reserved.</span>

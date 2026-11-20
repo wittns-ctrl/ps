@@ -213,6 +213,9 @@ button.pill{cursor:pointer;font-family:inherit}
 .svc:hover{transform:translateY(-4px)}
 .svc:hover svg{transform:scale(1.12)}
 .btn:active{transform:scale(.97)}
+/* WhatsApp buttons turn WhatsApp green on hover and keyboard focus */
+.btn.wa{transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
+.btn.wa:hover,.btn.wa:focus-visible{background:#25D366;color:#fff;border-color:#25D366;box-shadow:0 8px 22px rgba(37,211,102,.35)}
 @media (prefers-reduced-motion:reduce){.top,.hero>*,.tag,.tag i,.strip span{animation:none!important}.svc,.svc svg{transition:none!important}}
 .proj .thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;border-radius:16px;transition:transform .5s ease}
 .proj .thumb.has-img{height:auto;aspect-ratio:1900/972;overflow:hidden;border:1px solid var(--line);background:var(--line)}
