@@ -11,8 +11,16 @@ a{color:inherit;text-decoration:none}
 .card{background:var(--card);border-radius:var(--radius);padding:28px 40px}
 .alt{background:var(--card2)}
 /* top bar */
-.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:12px;flex-wrap:wrap}
-.top .l{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:12px 20px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:-.02em;color:var(--ink)}
+.brand svg{flex:none;display:block}
+.top .l{display:flex;align-items:center;gap:8px;color:var(--muted);margin-left:auto;min-width:0}
+.top .l .email{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* inline icons in buttons and pills */
+.btn svg,.pill svg,.proj h3 a svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.facts .pill{display:inline-flex;align-items:center;gap:7px}
+.proj h3 a{display:inline-flex;align-items:center;gap:3px}
+.proj h3 a svg{width:13px;height:13px}
 .pill{background:var(--chip);border-radius:999px;padding:7px 15px;font-size:12px;font-weight:600;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06);border:1px solid var(--line)}
 .top .r{color:var(--muted)} .top .r a:hover{color:var(--ink)}
 /* hero */
@@ -59,12 +67,10 @@ h2 span{color:var(--muted)}
 .proj p{font-size:13.5px;line-height:1.6;color:var(--muted);flex:1}
 .stack{display:flex;gap:6px;flex-wrap:wrap}
 .stack span{font-family:var(--mono);font-size:11px;padding:4px 9px;border-radius:999px;background:var(--chip);border:1px solid var(--line)}
-.projects{grid-template-columns:repeat(6,1fr)}
-.proj{grid-column:span 2}
-.proj.big{grid-column:span 3}
+.projects{grid-template-columns:repeat(2,1fr)}
 .proj .thumb{height:170px}
 /* skills */
-.skills{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 24px}
 .skills h4{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
 .skills ul{list-style:none;font-size:14px;line-height:2}
 /* timeline */
@@ -80,14 +86,40 @@ h2 span{color:var(--muted)}
 .contact h2{font-size:clamp(30px,4.4vw,50px);font-weight:700;letter-spacing:-.03em;max-width:520px}
 .contact .sub{margin-top:14px}
 .foot{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:110px;flex-wrap:wrap;gap:8px}
+@media (max-width:1024px){
+  .grid4{grid-template-columns:repeat(2,1fr)}
+}
 @media (max-width:860px){
-  .card,.sec{padding-left:22px;padding-right:22px}
-  .grid4,.skills{grid-template-columns:repeat(2,1fr)}
+  :root{--radius:32px}
+  .card,.sec{padding-left:24px;padding-right:24px}
+  .sec{padding-top:56px;padding-bottom:56px}
+  .hero{padding:24px 0 48px}
+  .skills{grid-template-columns:repeat(2,1fr)}
   .projects{grid-template-columns:1fr}
-  .proj,.proj.big{grid-column:auto}
   .about{grid-template-columns:1fr;gap:20px}
   .tl .row{grid-template-columns:1fr;gap:6px}
-  .top .r{width:100%}
+  .top .l{order:3;width:100%;margin-left:0}
+  .strip{padding:28px 24px;gap:16px 24px;justify-content:center}
+  .strip span{font-size:16px}
+  .contact{padding:64px 24px 24px}
+  .foot{margin-top:72px}
+}
+@media (max-width:560px){
+  body{padding:12px 10px}
+  :root{--radius:26px}
+  .card,.sec{padding-left:18px;padding-right:18px}
+  .sec{padding-top:44px;padding-bottom:44px}
+  .brand span{display:none}
+  .grid4,.skills{grid-template-columns:1fr}
+  .grid4{gap:24px}
+  .eyebrow{margin:18px 0 30px}
+  .eyebrow:before,.eyebrow:after{max-width:60px}
+  .sub{font-size:15px}
+  .btns .btn{flex:1 1 100%;justify-content:center}
+  .proj{padding:18px;border-radius:22px}
+  .proj .thumb{height:130px}
+  .foot{flex-direction:column;align-items:center;text-align:center;margin-top:56px}
+  .tag{left:64px}
 }
 html{scroll-behavior:smooth}
 .btn,.pill,.proj{transition:transform .25s ease,box-shadow .25s ease,background .25s}

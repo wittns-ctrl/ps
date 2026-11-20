@@ -4,12 +4,15 @@ export const profile = {
   name: 'Witness Mugisha',
   fullName: 'Mugisha Witness Bienvenue',
   email: 'mugishawitness15@gmail.com',
-  role: 'Backend Engineer · Aspiring AI Engineer',
-  headline: ['Engineering the systems behind ', 'great products.'],
+  role: 'Full Stack Developer',
+  headline: ['Building complete products, ', 'from interface to infrastructure.'],
   intro:
-    'Software developer and student at Rwanda Coding Academy, building scalable APIs and backend systems from Kigali.',
+    'Full stack developer and student at Rwanda Coding Academy, building fast React interfaces and scalable APIs from Kigali.',
   photo: '/headshot.jpg',
 }
+
+// Pre-filled first message for email and WhatsApp.
+export const contactMessage = "Hi Witness, I found your portfolio and I'd like to talk about a project."
 
 export const socials = [
   { label: 'GitHub', href: 'https://github.com/wittns-ctrl' },
@@ -19,23 +22,28 @@ export const socials = [
 ]
 
 export const stack = [
-  ['N', 'Node.js'], ['Ns', 'NestJS'], ['Py', 'Python'], ['F', 'FastAPI'],
-  ['Pg', 'PostgreSQL'], ['M', 'MongoDB'], ['R', 'Redis'], ['D', 'Docker'],
+  ['Re', 'React'], ['TS', 'TypeScript'], ['N', 'Node.js'], ['Ns', 'NestJS'], ['Py', 'Python'],
+  ['F', 'FastAPI'], ['Pg', 'PostgreSQL'], ['M', 'MongoDB'], ['R', 'Redis'], ['D', 'Docker'],
 ]
 
 export const services = [
-  { icon: 'server', title: 'Backend Development', text: 'Robust, maintainable server-side apps with Node.js, NestJS, Express and FastAPI.' },
-  { icon: 'code', title: 'API Design & Integration', text: 'RESTful APIs with JWT auth, role-based access and clear Swagger docs.' },
+  { icon: 'layers', title: 'Full Stack Web Apps', text: 'End-to-end products: React front ends wired to secure, well-structured APIs and databases.' },
+  { icon: 'monitor', title: 'Frontend Development', text: 'Responsive, accessible interfaces in React and TypeScript that feel fast on every screen.' },
+  { icon: 'server', title: 'Backend & APIs', text: 'RESTful services in Node.js, NestJS, Express and FastAPI, with JWT auth, roles and Swagger docs.' },
   { icon: 'db', title: 'Databases & Performance', text: 'Solid data models on PostgreSQL, MySQL and MongoDB, with Redis caching and BullMQ jobs.' },
-  { icon: 'chip', title: 'AI & Data', note: '(exploring)', text: 'Data work with NumPy and Pandas, growing toward AI engineering.' },
 ]
 
 export const about = [
-  "I'm a software developer who builds scalable, efficient and user-centred applications. I specialise in backend engineering and API design, turning real-world problems into reliable systems with Node.js, NestJS, Express, Python and FastAPI.",
-  "I care about clean architecture, secure authentication and well-documented APIs. I'm always learning, and I'm now growing into AI engineering so I can build intelligent solutions that make a real impact.",
+  "I'm a full stack developer who builds scalable, efficient and user-centred applications. I work across the whole product: React and TypeScript on the front end, and Node.js, NestJS, Express, Python and FastAPI behind it.",
+  "I care about clean architecture, secure authentication, well-documented APIs and interfaces that are a pleasure to use. I'm always learning, and I'm now growing into AI engineering so I can build intelligent solutions that make a real impact.",
 ]
 
-export const facts = ['📍 Kigali, Rwanda', '🎓 Rwanda Coding Academy', '⚙️ Backend · APIs', '🤖 Learning AI/ML']
+export const facts = [
+  { icon: 'pin', text: 'Kigali, Rwanda' },
+  { icon: 'cap', text: 'Rwanda Coding Academy' },
+  { icon: 'layers', text: 'Full Stack · Web & APIs' },
+  { icon: 'sparkle', text: 'Learning AI/ML' },
+]
 
 // To add a screenshot: put the image in /public (e.g. public/supameal.png) and set image: '/supameal.png'
 export const projects = [
@@ -43,8 +51,8 @@ export const projects = [
     name: 'SupaMeal',
     url: 'https://supameal.vercel.app/',
     image: null,
-    text: 'Restaurant ordering and management platform with a NestJS/TypeScript backend.',
-    tech: ['NestJS', 'TypeScript', 'React'],
+    text: 'Restaurant ordering and management platform with a React front end and a NestJS/TypeScript backend.',
+    tech: ['React', 'NestJS', 'TypeScript'],
   },
   {
     name: 'UmucoCore',
@@ -53,17 +61,11 @@ export const projects = [
     text: 'A digital archive preserving and sharing Rwandan culture.',
     tech: ['Node.js', 'API'],
   },
-  {
-    name: 'D2A Health',
-    url: 'https://d2a-health.vercel.app/',
-    image: null,
-    text: 'Digital health platform connecting patients with care.',
-    tech: ['Node.js', 'API'],
-  },
 ]
 
 export const skills = [
-  { group: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'C++'] },
+  { group: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C++'] },
+  { group: 'Frontend', items: ['React', 'HTML · CSS', 'Responsive UI', 'Vite', 'API integration'] },
   { group: 'Backend', items: ['Node.js · NestJS', 'Express · FastAPI', 'REST APIs', 'JWT · Auth', 'Swagger'] },
   { group: 'Databases', items: ['PostgreSQL', 'MongoDB', 'MySQL', 'Redis'] },
   { group: 'Tools', items: ['Git & GitHub', 'Docker · Linux', 'Postman', 'BullMQ · Cloudinary', 'Mongoose · SQLAlchemy'] },
@@ -72,5 +74,5 @@ export const skills = [
 
 // TODO: add program name and start year.
 export const education = [
-  { when: 'Present', title: 'Rwanda Coding Academy', text: 'Student in software programming, focused on backend engineering and API design.' },
+  { when: 'Present', title: 'Rwanda Coding Academy', text: 'Student in software programming, focused on full stack development and API design.' },
 ]

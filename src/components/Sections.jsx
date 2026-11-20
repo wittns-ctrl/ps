@@ -15,7 +15,7 @@ export function Stack() {
 export function Services() {
   return (
     <Reveal className="card sec">
-      <h2>Building reliable backends <span>and clean APIs for teams, founders and ideas.</span></h2>
+      <h2>Building complete web products <span>for teams, founders and ideas, front end to back end.</span></h2>
       <Eyebrow>Services</Eyebrow>
       <div className="grid4">
         {services.map(s => (
@@ -37,7 +37,7 @@ export function About() {
         <h2>About me</h2>
         <div>
           {about.map((p, i) => <p key={i}>{p}</p>)}
-          <div className="facts">{facts.map(f => <span className="pill" key={f}>{f}</span>)}</div>
+          <div className="facts">{facts.map(f => <span className="pill" key={f.text}><Icon name={f.icon} />{f.text}</span>)}</div>
         </div>
       </div>
     </Reveal>
@@ -55,7 +55,7 @@ export function Projects() {
             <div className="thumb">
               {p.image ? <img src={p.image} alt={`${p.name} screenshot`} /> : new URL(p.url).hostname.replace(/^www\./, '')}
             </div>
-            <h3>{p.name} <a href={p.url} target="_blank" rel="noopener">Live ↗</a></h3>
+            <h3>{p.name} <a href={p.url} target="_blank" rel="noopener noreferrer">Live <Icon name="arrow" /></a></h3>
             <p>{p.text}</p>
             <div className="stack">{p.tech.map(t => <span key={t}>{t}</span>)}</div>
           </article>
