@@ -75,6 +75,6 @@ export const education = [
   {
     when: '2025 – Present',
     title: 'Rwanda Coding Academy',
-    text: 'Software Programming and Embedded Systems. Focused on full stack development and API design.',
+    text: 'Software Programming and Embedded Systems. Focused on full stack development, API design and UI & UX design.',
   },
 ]
