@@ -62,13 +62,6 @@ export const projects = [
   },
 ]
 
-// Prices are "starting from", in US dollars. `popular: true` gives a card the dark highlight.
-export const pricing = [
-  { name: 'Starter', price: 150, features: ['1–3 page website', 'Responsive design', 'Contact form', 'Deployed and live'] },
-  { name: 'Business', price: 400, popular: true, features: ['4–8 pages', 'Editable content', 'SEO basics', '1 month of support'] },
-  { name: 'Full Stack MVP', price: 800, features: ['React front end', 'API and database', 'Auth and dashboard', 'Deployment'] },
-]
-
 export const skills = [
   { group: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C++'] },
   { group: 'Frontend', items: ['React', 'HTML · CSS', 'Responsive UI', 'Vite', 'API integration'] },

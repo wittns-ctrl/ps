@@ -2,7 +2,6 @@ import { useRef, useState } from 'react'
 import Hero from './components/Hero.jsx'
 import { Stack, Services, About, Projects, Skills, Education } from './components/Sections.jsx'
 import Contact from './components/Contact.jsx'
-import Pricing from './components/Pricing.jsx'
 import { profile } from './data.js'
 
 export default function App() {
@@ -32,7 +31,6 @@ export default function App() {
         <Services />
         <About />
         <Projects />
-        <Pricing />
         <Skills />
         <Education />
         <Contact onCopy={() => copyEmail('Email address copied')} notify={notify} />
