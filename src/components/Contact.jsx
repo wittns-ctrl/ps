@@ -46,7 +46,7 @@ export default function Contact({ onCopy, notify }) {
 
   return (
     <Reveal className="card alt contact" id="contact">
-      <div className="hand"><Icon name="hand" /></div>
+      <div className="hand"><Icon name="send" /></div>
       <h2>Tell me about your next project</h2>
       <p className="sub">Open to full stack roles, freelance work and collaborations. Email or WhatsApp me for any enquiries.</p>
       <div className="btns">
