@@ -65,8 +65,6 @@ h2 span{color:var(--muted)}
 .proj h3{font-size:17px;display:flex;justify-content:space-between;align-items:center}
 .proj h3 a{font-size:12px;font-weight:600;color:var(--muted)}
 .proj p{font-size:13.5px;line-height:1.6;color:var(--muted);flex:1}
-.stack{display:flex;gap:6px;flex-wrap:wrap}
-.stack span{font-family:var(--mono);font-size:11px;padding:4px 9px;border-radius:999px;background:var(--chip);border:1px solid var(--line)}
 .projects{grid-template-columns:repeat(2,1fr)}
 .proj .thumb{height:170px}
 /* skills */

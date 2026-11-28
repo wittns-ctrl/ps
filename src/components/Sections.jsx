@@ -59,7 +59,6 @@ export function Projects() {
             </a>
             <h3>{p.name} <a href={p.url} target="_blank" rel="noopener noreferrer">Live <Icon name="arrow" /></a></h3>
             <p>{p.text}</p>
-            <div className="stack">{p.tech.map(t => <span key={t}>{t}</span>)}</div>
           </article>
         ))}
       </div>

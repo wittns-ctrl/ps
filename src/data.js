@@ -51,21 +51,18 @@ export const projects = [
     url: 'https://getlectio.vercel.app/',
     image: '/lectio.png',
     text: 'Free PC health monitor for Windows. Tracks temperatures, CPU and GPU load, memory and drives, and warns you as soon as something crosses a safe limit.',
-    tech: [],
   },
   {
     name: 'SupaMeal',
     url: 'https://supameal.vercel.app/',
     image: '/supameal.jpg',
     text: 'Restaurant ordering and management platform with a React front end and a NestJS/TypeScript backend.',
-    tech: ['React', 'NestJS', 'TypeScript'],
   },
   {
     name: 'UmucoCore',
     url: 'https://www.umucocore.rw/',
     image: '/umucocore.jpg',
     text: 'A digital archive preserving and sharing Rwandan culture.',
-    tech: ['Node.js', 'API'],
   },
 ]
 
