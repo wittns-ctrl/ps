@@ -1,4 +1,4 @@
-# Witness Mugisha · Portfolio (React + Vite)
+#Bienvenue Witness Mugisha · Portfolio (React + Vite)
 
 ## Run it
 1. Install Node.js 18+ from https://nodejs.org (LTS).
