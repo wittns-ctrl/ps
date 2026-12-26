@@ -59,10 +59,16 @@ export const projects = [
     text: 'Restaurant ordering and management platform with a React front end and a NestJS/TypeScript backend.',
   },
   {
-    name: 'UmucoCore',
-    url: 'https://www.umucocore.rw/',
-    image: '/umucocore.jpg',
-    text: 'A digital archive preserving and sharing Rwandan culture.',
+    name: 'Asphalt Redline',
+    url: 'https://asphalt-redline.vercel.app/',
+    image: '/asphalt-redline.jpg',
+    text: 'Free 3D racing game for Windows, Linux and Android, built with Godot. 14 cars, four tracks by day or night, a championship mode and crash damage that stays on the car.',
+  },
+  {
+    name: 'Sage',
+    url: 'https://sage-seven-theta.vercel.app/',
+    image: '/sage.jpg',
+    text: 'AI study helper that explains any question at your level. Reads notes, PDFs and Word files, and runs Python, JavaScript and HTML in the browser.',
   },
 ]
 
