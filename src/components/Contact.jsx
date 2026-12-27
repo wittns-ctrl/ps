@@ -45,14 +45,13 @@ export default function Contact({ onCopy, notify }) {
   }
 
   return (
-    <Reveal className="card alt contact" id="contact">
-      <div className="hand"><Icon name="send" /></div>
-      <h2>Tell me about your next project</h2>
-      <p className="sub">Open to full stack roles, freelance work and collaborations. Email or WhatsApp me for any enquiries.</p>
+    <Reveal className="card contact" id="contact">
+      <h2>Let's talk about your project</h2>
+      <p className="sub">Open to full stack roles, freelance work and collaborations. Send me an email or a WhatsApp message.</p>
       <div className="btns">
         <div className="menu-wrap" ref={menuRef}>
           <button type="button" className="btn" aria-haspopup="menu" aria-expanded={open} onClick={() => setOpen(o => !o)}>
-            <Icon name="mail" />Email Me<Icon name="chevron" className={`chev${open ? ' up' : ''}`} />
+            <Icon name="mail" />Email me<Icon name="chevron" className={`chev${open ? ' up' : ''}`} />
           </button>
           {open && (
             <div className="menu" role="menu" aria-label="Choose how to email">
