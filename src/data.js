@@ -68,7 +68,7 @@ export const projects = [
     name: 'Sage',
     url: 'https://sage-seven-theta.vercel.app/',
     image: '/sage.jpg',
-    text: 'AI study helper that explains any question at your level. Reads notes, PDFs and Word files, and runs Python, JavaScript and HTML in the browser.',
+    text: 'AI study helper that explains any question at your level, with photo and PDF uploads, a code canvas, quizzes and flashcards. Built with Next.js, React, TypeScript, Tailwind CSS, Supabase (PostgreSQL) and Google Gemini, plus Android, Windows and Linux apps in React Native and Electron.',
   },
 ]
 
