@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
 import { Stack, Services, About, Projects, Skills, Education } from './components/Sections.jsx'
 import Contact from './components/Contact.jsx'
@@ -25,16 +26,18 @@ export default function App() {
 
   return (
     <>
-      <div className="wrap">
+      <a className="skip" href="#main">Skip to content</a>
+      <Nav />
+      <main className="wrap" id="main">
         <Hero onCopy={() => copyEmail()} />
         <Stack />
-        <Services />
-        <About />
         <Projects />
+        <Services />
         <Skills />
+        <About />
         <Education />
         <Contact onCopy={() => copyEmail('Email address copied')} notify={notify} />
-      </div>
+      </main>
       <div className={`toast${toast.show ? ' show' : ''}`} role="status">{toast.text}</div>
     </>
   )

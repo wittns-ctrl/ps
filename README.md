@@ -15,5 +15,5 @@ or GitHub Pages.
 
 ## Layout
 - `src/App.jsx` page layout and copy-email toast
-- `src/components/` Hero, sections, contact, scroll-reveal
+- `src/components/` top menu, hero, sections, contact, scroll-reveal
 - `src/index.css` the Soft Mono styles
